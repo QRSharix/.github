@@ -9,8 +9,8 @@ installs as a Progressive Web App and works offline.
 
 | Repository | What it is |
 |---|---|
-| [qrsharix.github.io](https://github.com/QRSharix/qrsharix.github.io) | QRShare, the web app (TypeScript) |
-| [core](https://github.com/QRSharix/core) | QRShare's core in Rust: frame protocol v3, LT fountain code, a sender for terminals and consoles |
+| [qrsharix.github.io](https://github.com/QRSharix/qrsharix.github.io) | QRSharix, the web app (TypeScript) |
+| [core](https://github.com/QRSharix/core) | QRSharix's core in Rust: frame protocol v3, LT fountain code, a sender for terminals and consoles |
 | [specification](https://github.com/QRSharix/specification) | Requirements of the core and the shared protocol |
 
 The Rust core speaks the app's frame protocol: its LT symbols are identical to
